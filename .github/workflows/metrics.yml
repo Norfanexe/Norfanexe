@@ -1,0 +1,29 @@
+name: GitHub Metrics
+on:
+  schedule:
+    # Atualizar todos os dias às 06:00
+    - cron: "0 6 * * *"
+  # Atualização manual
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Gerar card de métricas
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Sao_Paulo
+          config_display: large
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_ignored: html, css
+          plugin_languages_indepth: no
+          theme: dark
