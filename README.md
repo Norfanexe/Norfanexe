@@ -6,11 +6,9 @@
 
 ### GitHub Metrics 💻
 
-<img
-src="https://github-readme-stats-sigma-five.vercel.app/api?username=Norfanexe&show_icons=true&theme=tokyonight"/>
-
-<img
-src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Norfanexe&layout=compact&theme=tokyonight"/>
+<p align="center">
+  <img src="assets/metrics.svg" alt="GitHub Metrics de Rodrigo Pereira Costa" width="100%">
+</p>
 
 ### Qualidade de Software | QA
 
