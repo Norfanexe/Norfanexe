@@ -2,7 +2,15 @@
   <img src="assets/banner/banner-github.png" alt="Banner Rodrigo Pereira Costa" width="100%">
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
 
 ### GitHub Metrics 💻
 
@@ -10,169 +18,116 @@
   <img src="assets/metrics.svg" alt="GitHub Metrics de Rodrigo Pereira Costa" width="100%">
 </p>
 
-### Qualidade de Software | QA
+---
 
-Profissional de Qualidade de Software com experiência prática em testes Web, testes de APIs e automação, contribuindo para a construção de soluções confiáveis por meio de boas práticas de qualidade e melhoria contínua.
+## Posicionamento
 
-Atualmente combino minha atuação em operações e análise de processos com estudos e projetos voltados para testes de software, buscando contribuir para o desenvolvimento de produtos mais seguros, confiáveis e alinhados às necessidades do negócio.
+Profissional de **Quality Assurance (QA)** com base em **Tecnologia da Informação (UNIVESP)** e **Administração (ETEC)**, atuando na interseção entre validação técnica (Web, APIs REST e automação) e análise de processos, regras de negócio e prevenção de falhas em operações.
 
-Minha visão é que a qualidade é construída por meio do entendimento das regras de negócio, da colaboração entre equipes e da melhoria contínua, e não apenas pela execução de testes.
+Minha abordagem prioriza cobertura baseada em risco, rastreabilidade de defeitos e comunicação objetiva com engenharia e produto — tratando testes como mecanismo de confiabilidade operacional, não como etapa burocrática.
 
 ---
 
-## Especialidade
+## Matriz Técnica
 
-Minha trajetória profissional foi construída com base em organização, análise de processos, comunicação entre equipes e resolução de problemas. Essas experiências fortaleceram minha visão analítica e meu compromisso com a melhoria contínua, competências que hoje aplico na área de Qualidade de Software.
-
-Ao longo da minha formação acadêmica e dos projetos desenvolvidos, adquiri experiência prática em testes Web, testes de APIs e automação, utilizando ferramentas como Playwright, Postman e Swagger, além de metodologias ágeis e boas práticas de qualidade.
-
-Atualmente, busco evoluir continuamente como profissional de QA, contribuindo para o desenvolvimento de produtos confiáveis por meio de testes bem estruturados, entendimento das regras de negócio e colaboração com equipes multidisciplinares.
-
-Acredito que bons testes começam com boas perguntas. Por isso, procuro compreender o contexto, as regras de negócio e os riscos envolvidos antes de definir uma estratégia de validação.
-
----
-
-## Conhecimentos e Habilidades
-
-| Área                      | Competências                                                                                                         |
-| ------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| **Qualidade de Software** | Planejamento e execução de testes Web, APIs, testes funcionais, exploratórios e regressivos                          |
-| **Automação**             | Desenvolvimento e manutenção de testes automatizados com Playwright e JavaScript                                     |
-| **APIs**                  | Validação de endpoints REST, contratos, requisições HTTP e respostas JSON utilizando Postman e Swagger               |
-| **Ferramentas**           | Git, GitHub, Jira, Confluence e SQL                                                                                  |
-| **Metodologias**          | Scrum, Kanban, BDD e Testes Baseados em Risco                                                                        |
-| **Diferenciais**          | Investigação de problemas, análise de processos, documentação técnica, comunicação entre equipes e melhoria contínua |
+| Frente | Escopo e Ferramentas |
+| :--- | :--- |
+| **Automação Web & E2E** | Playwright, JavaScript, testes funcionais, regressivos e geração de relatórios HTML |
+| **APIs & Contratos** | Postman, Swagger, validação de status HTTP, payloads JSON, autenticação e cenários negativos |
+| **Qualidade & Gestão** | Casos de teste, BDD (Gherkin), análise de causa raiz, gestão de defeitos, Jira e Confluence |
+| **Dados & Controle** | Consultas SQL para verificação de consistência, organização de evidências e Git / GitHub Actions |
 
 ---
 
-## QA User Management
+## Projetos
+
+### QA User Management — Automação E2E
 
 <p align="center">
-  <img src="assets/imagens/qa-user-management-cover.png" width="100%">
+  <img src="assets/imagens/qa-user-management-cover.png" alt="QA User Management" width="100%">
 </p>
 
-Aplicação desenvolvida para simular um sistema de gerenciamento de usuários, servindo como ambiente para prática de testes manuais e automatizados.
+Suíte de testes e ambiente de validação para fluxos CRUD e regras de negócio de usuários.
 
-### 🎯 Meu papel
-
-- Desenvolvimento da aplicação e da estratégia de testes.
-- Planejamento e implementação da automação utilizando Playwright.
-- Estruturação dos cenários de validação e regressão.
-
-### ✅ Principais entregas
-
-- 42 casos de teste automatizados
-- Testes positivos e negativos
-- Validação de regras de negócio
-- Testes de regressão
-- Relatório HTML de execução
-- Estrutura preparada para expansão da suíte
-
-### 💻 Tecnologias
-
-`Playwright` • `JavaScript` • `HTML` • `CSS` • `LocalStorage`
+* **Escopo:** 42 cenários automatizados (positivos, negativos e regressão) com relatório HTML.
+* **Stack:** `Playwright` • `JavaScript` • `HTML` • `CSS` • `LocalStorage`
 
 <p align="center">
-<a href="https://github.com/Norfanexe/qa-user-management-playwright">
-<img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
+  <a href="https://github.com/Norfanexe/qa-user-management-playwright">
+    <img src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório QA User Management">
+  </a>
 </p>
 
 ---
 
-## API Payments QA Lab
+### API Payments QA Lab — Validação de APIs REST
 
 <p align="center">
-  <img src="assets/imagens/api-payments-cover.png" width="100%">
+  <img src="assets/imagens/api-payments-cover.png" alt="API Payments QA Lab" width="100%">
 </p>
 
-Laboratório desenvolvido para praticar testes em APIs REST simulando cenários de pagamentos, com foco na validação de regras de negócio, autenticação, respostas HTTP e consistência dos dados.
+Coleções e cenários focados em fluxos de pagamento, contratos HTTP, autenticação e tratamento de falhas.
 
-### 🎯 Meu papel
-
-- Planejamento e execução dos cenários de teste.
-- Validação de endpoints e contratos da API.
-- Organização das coleções e documentação dos testes.
-
-### ✅ Principais entregas
-
-- Testes de endpoints REST
-- Validação de códigos de status HTTP
-- Verificação de payloads JSON
-- Testes positivos e negativos
-- Organização de coleções reutilizáveis
-
-### 💻 Tecnologias
-
-`Postman` • `REST APIs` • `HTTP` • `JSON` • `Swagger`
+* **Escopo:** Validação de endpoints, códigos de status, payloads JSON e cenários de borda/erro.
+* **Stack:** `Postman` • `REST APIs` • `HTTP` • `JSON` • `Swagger`
 
 <p align="center">
-<a href="https://github.com/Norfanexe/api-payments-qa-lab">
-<img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
+  <a href="https://github.com/Norfanexe/api-payments-qa-lab">
+    <img src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório API Payments QA Lab">
+  </a>
 </p>
 
 ---
 
-## Desafio QA Beedoo
+### Desafio QA Beedoo — Análise Funcional e Defeitos
 
 <p align="center">
-  <img src="assets/imagens/beedoo-cover.png" width="100%">
+  <img src="assets/imagens/beedoo-cover.png" alt="Desafio QA Beedoo" width="100%">
 </p>
 
-Projeto desenvolvido como desafio técnico de Quality Assurance, contemplando testes manuais, documentação estruturada, análise crítica de bugs e raciocínio orientado à qualidade de software.
+Documentação de casos de teste, matriz de execução, evidências e registro estruturado de bugs.
 
-### 🎯 Meu papel
-
-- Levantamento dos requisitos.
-- Planejamento dos cenários de teste.
-- Execução dos testes funcionais.
-- Registro e documentação dos defeitos encontrados.
-
-### ✅ Principais entregas
-
-- Casos de teste estruturados
-- Relatório de execução
-- Registro de bugs
-- Evidências dos testes
-- Documentação completa do processo
-
-### 💻 Tecnologias
-
-`Excel` • `Documentação` • `Testes Manuais` • `DevTools`
+* **Escopo:** Levantamento de requisitos, testes exploratórios/funcionais e classificação de severidade.
+* **Stack:** `Testes Manuais` • `BDD / Gherkin` • `Excel` • `DevTools`
 
 <p align="center">
-<a href="https://github.com/Norfanexe/DESAFIO-QA-BEEDOO-2025">
-<img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
+  <a href="https://github.com/Norfanexe/DESAFIO-QA-BEEDOO-2025">
+    <img src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Desafio QA Beedoo">
+  </a>
 </p>
 
 ---
 
-## Compass UOL – Quality AI
+### Compass UOL – Quality AI
 
 <p align="center">
-  <img src="assets/imagens/compass-cover.png" width="100%">
+  <img src="assets/imagens/compass-cover.png" alt="Compass UOL Quality AI" width="100%">
 </p>
 
-Projeto desenvolvido durante a formação em Quality Engineering na Compass UOL, aplicando práticas de qualidade de software, testes de APIs, automação e fundamentos de computação em nuvem (AWS).
+Entregas práticas de Quality Engineering cobrindo automação Web/API, fundamentos de nuvem e apoio de IA na qualidade.
 
-### 🎯 Meu papel
+* **Escopo:** Scripts automatizados, validação de serviços e documentação técnica em fluxo ágil.
+* **Stack:** `Playwright` • `Postman` • `JavaScript` • `Mocha & Chai` • `AWS` • `Git`
 
-- Desenvolvimento das atividades propostas ao longo da trilha.
-- Aplicação de testes e automação.
-- Documentação das entregas e boas práticas de QA.
+<p align="center">
+  <a href="https://github.com/Norfanexe/Compass-Uol-Quality-AI">
+    <img src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Compass UOL Quality AI">
+  </a>
+</p>
 
-### ✅ Principais entregas
+---
 
-- Testes Web e de APIs
-- Automação com Playwright
-- Integração de AWS e IA aplicada à Qualidade
-- Documentação técnica
+## Formação
 
-### 💻 Tecnologias
+* **Compass UOL:** AWS & AI for Software Quality Engineering
+* **Udemy:** Automated Software Testing with Playwright | Automação de Testes de API com Postman | Fundamentos de QA
 
-`Playwright` • `Postman` • `AWS` • `JavaScript` • `Git` • `Mocha & Chai`
+---
+
+## Contato
+
+* **LinkedIn:** [linkedin.com/in/rodrigo-p-049465179](https://www.linkedin.com/in/rodrigo-p-049465179/)
+* **E-mail:** Rodrigo68467@outlook.com
 
 <p align="center">
 <a href="https://github.com/Norfanexe/Compass-Uol-Quality-AI">
@@ -200,14 +155,11 @@ Entendo que o papel do QA vai além da validação de funcionalidades. Um profis
 - Automated Software Testing with Playwright — Udemy
 - Automação de Testes de API com Postman + Projeto — Udemy
 
-### Banco de Dados
-- Banco de Dados 1: Fundamentos — Instituto Federal do Rio Grande do Sul (IFRS)
-
 ---
 
 ## Contato
 
-Estou sempre aberto para trocar experiências sobre Qualidade de Software, colaborar em projetos e conhecer novas oportunidades profissionais.
+Estou sempre aberto para trocar experiências, colaborar em projetos e conhecer novas oportunidades profissionais.
 
 - 💼 **LinkedIn:** https://www.linkedin.com/in/rodrigo-p-049465179/
 - 📧 **E-mail:** Rodrigo68467@outlook.com
