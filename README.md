@@ -124,11 +124,6 @@ Entregas práticas de Quality Engineering cobrindo automação Web/API, fundamen
 
 ---
 
-## Contato
-
-* **LinkedIn:** [linkedin.com/in/rodrigo-p-049465179](https://www.linkedin.com/in/rodrigo-p-049465179/)
-* **E-mail:** Rodrigo68467@outlook.com
-
 <p align="center">
 <a href="https://github.com/Norfanexe/Compass-Uol-Quality-AI">
 <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white">
